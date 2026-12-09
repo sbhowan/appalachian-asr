@@ -1,0 +1,5 @@
+cleaned_data
+old_data
+speaker_mp3s
+.DS_Store
+__pycache__
