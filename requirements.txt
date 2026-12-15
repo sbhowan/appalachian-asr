@@ -1,0 +1,20 @@
+# Data and stats
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+tqdm
+wordfreq
+
+# Aim 1 model
+gpboost
+
+# Aim 2 text taggers
+sklearn-crfsuite
+torch
+transformers
+
+# Audio
+librosa
+soundfile
