@@ -12,7 +12,7 @@ control words, using a GPBoost mixed-effects model.
 **Aim 2: Detection.** Trains CRF and RoBERTa taggers on gold text, tests them on ASR transcripts,
 and trains a detector on frozen wav2vec 2.0 hidden states.
 
-## Pipeline (run in this order)
+## Pipeline
 
 | Step | Script |
 | --- | --- |
